@@ -1,16 +1,45 @@
-## Hi there 👋
 
-<!--
-**majorpaul1/majorpaul1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Major Paul 👋
 
-Here are some ideas to get you started:
+### Computer Science Graduate | Aspiring Backend Developer | Fintech Enthusiast
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science graduate passionate about building practical software solutions and exploring how technology can transform financial services.
+
+I'm currently developing my skills in backend engineering, Python and financial technology.
+
+## 🛠️ Technologies & Tools
+
+- Python
+- JavaScript
+- HTML & CSS
+- Flask
+- Git & GitHub
+- SQL
+
+## 🎯 Current Focus
+
+- Backend development with Python
+- REST API development
+- Database management with PostgreSQL
+- Financial technology and payment systems
+- Software engineering best practices
+
+## 🚀 Projects
+
+### Context Word Meaning Application
+My final-year Computer Science project focused on understanding word meanings based on their context in sentences.
+
+### Digital Wallet API
+Currently developing a simulated digital wallet system to explore financial transactions, API development and database management.
+
+## 📚 Currently Learning
+
+- FastAPI
+- PostgreSQL
+- API testing with Postman
+- Backend engineering
+- Fintech fundamentals
+
+## 🤝 Let's Connect
+
+- GitHub: [@majorpaul1](https://github.com/majorpaul1)
